@@ -21,4 +21,4 @@ Ordinary deaths can deploy the backpack as persistent storage. The **void perman
 
 ## Release
 
-The current public package is **0.6.10**. Install both included packs together and keep the backpack in the off-hand when using wearable automation.
+The current public package is **0.6.15**. Install both included packs together and keep the backpack in the off-hand when using wearable automation.
