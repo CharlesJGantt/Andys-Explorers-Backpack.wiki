@@ -18,7 +18,7 @@ Unlock the Bedroll and Campsite Kit, withdraw the kit from its dedicated Camping
 
 ## Campsite will not pack up
 
-Interact with the protected campsite campfire again. Empty the native campsite chest first; packing is intentionally refused while it contains items. The reusable kit returns to its dedicated Camping pocket, or safely to inventory/feet if necessary.
+Interact with the protected campsite campfire again. The campsite chest does not need emptying and no backpack space is required; its contents are archived to you and return on your next deployment. Pack-up is refused when a temporary camp piece was changed, and when the chest cannot be emptied safely because your own chest is placed directly against the campsite chest and the two form one large chest. Move that chest and pack up again. The reusable kit returns to its dedicated Camping pocket, or safely to inventory/feet if necessary.
 
 ## Guidebook could not be created
 

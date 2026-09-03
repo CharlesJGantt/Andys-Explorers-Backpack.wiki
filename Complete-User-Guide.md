@@ -64,11 +64,15 @@ Withdraw and place the bed normally for genuine Minecraft sleeping, spawn-point,
 
 ## Reusable Campsite Kit
 
-The kit requires the Bedroll. Its 32 consumed wool blocks determine the permanent tent and bed color by dominant count. Withdraw it from the Camping pocket and use it on the ground in a visibly open area. Only one campsite may be active per owner.
+The kit requires the Bedroll. Its 44 consumed wool blocks must all be one color, and that color becomes the permanent tent and bed color. The three consumed lanterns must all match each other and become the tent lighting; every vanilla lantern is accepted, including all four copper oxidation stages and their waxed forms. The Campfire, Soul Campfire, Comforting Campfire, Comforting Soul Campfire, Hearthfire Campfire, or Hearthfire Soul Campfire actually consumed determines the permanent tent hearth. Withdraw it from the Camping pocket and use it on the ground in a visibly open area. Only one campsite may be active per owner.
 
-The authored camp includes a tall stepped A-frame, closed rear wall, reusable vanilla bed, native chest, two exterior lantern posts, rear hanging lantern, center entrance post, and a protected campfire two blocks in front. It is not an Abandoned Camp structure.
+From 0.6.21 the camp checks every cell it would occupy before placing anything, so it can no longer overwrite a build. Grass, ferns, flowers, bushes, dead bush, leaves, petals, and snow layers are cleared as it deploys. Logs, solid blocks, liquids, and farmland or crops refuse the site and name the exact coordinate in the way, and every camp floor block must sit on solid ground so the camp cannot overhang a ledge. A refused site costs nothing: the kit is not consumed.
 
-Other players cannot open the campsite chest and temporary campsite blocks cannot be harvested normally. To pack up, empty the chest and interact with the protected campfire. The blocks are removed and the owner-linked kit returns to its Camping pocket, with safe inventory/feet fallbacks.
+The authored camp includes a tall stepped A-frame, closed rear wall, reusable vanilla bed, native chest, two exterior lantern posts, rear hanging lantern, center entrance post, and a protected hearth two blocks in front. It is not an Abandoned Camp structure.
+
+Other players cannot open the campsite chest and temporary campsite blocks cannot be harvested normally. To pack up, interact with the protected hearth; the chest does not need emptying first. The chest and everything inside it are archived to the owner and return inside the chest on the next deployment, the same way the standalone Andy's Portable Campsite add-on works. Nothing is moved into backpack storage and nothing is dropped on the ground. The blocks are removed and the owner-linked kit returns to its Camping pocket, with safe inventory/feet fallbacks. If the camp uses copper lanterns, the oxidation stage each one reached is remembered and restored the next time you deploy.
+
+Andy's Comforting Campfires (0.1.10+) is optional. If it is installed and the kit's hearth is a Comforting Campfire or Hearthfire Campfire, the deployed hearth is registered with Comforting Campfires for Comfort healing, runes, and its crouch + interact status menu; unregistering happens automatically on pack-up. Without Comforting Campfires, the same hearth choice still deploys and packs up as an ordinary vanilla Campfire or Soul Campfire. Community Comfort tiers are not accepted.
 
 ## Explorer's Guidebook
 
